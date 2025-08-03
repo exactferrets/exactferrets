@@ -1,16 +1,30 @@
-## Hi there 👋
+# 👋 Hello, I'm Jack
 
-<!--
-**exactferrets/exactferrets** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm just getting started on my journey into development, mostly exploring things that seem fun or weird enough to break. Currently diving into:
 
-Here are some ideas to get you started:
+- 🧪 TypeScript & Rust (yes, both)
+- 🌐 Web3 & decentralized protocols
+- 🛠 Making small things that *might* be useful
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🌱 Learning Goals
+
+- Build a few silly apps or bots
+- Learn GitHub & open-source workflows
+- Explore cool projects in the Web3 space (Farcaster, Frames, etc.)
+- Ask dumb questions without fear 😅
+
+---
+
+## 🧠 Projects I'm tinkering with
+
+- `tiny-scripts`: small automations in JS
+- `learning-rust`: beginner-level Rust code
+- `random-ui-stuff`: building random UIs with Next.js or Svelte
+
+---
+
+### 💬 Motto
+
+> "Build first. Regret later. Learn always."
